@@ -6,7 +6,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=header&text=&fontSize=16" width="100%">
 
-### 🌟 Passionate Developer | 💡 Problem Solver | 🎯 Innovation Driven
+### I'm a good old Passionate Developer 🌟
 
 [![Discord](https://img.shields.io/badge/Discord-Join%20My%20Server-%235865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/RSp2CSuMny)
 [![Website](https://img.shields.io/badge/Website-Visit%20Now-%2300D4AA?style=for-the-badge&logo=safari&logoColor=white)](https://anonymousgca.eu/)
@@ -16,7 +16,7 @@
 
 ---
 
-## 🚀 About Me
+## Something About Me
 
 ```javascript
 const anonymousGCA = {
@@ -38,34 +38,34 @@ const anonymousGCA = {
         tools: ["VSCode", "IntelliJ", "Postman"]
     },
     currentProject: "Building and studying at university in computer science 💼",
-    funFact: "I debug with $inspect() and .log and I'm not ashamed! 🐛"
+    funFact: "I debug with .log and functions and it doesn't bother me! 🐛"
 };
 ```
 
 <div align="center">
 
-## 🛠️ Tech Arsenal
+## Some Tech I like
 
-### Frontend Mastery
+### Frontend
 <img src="https://skillicons.dev/icons?i=html,css,js,svelte,bootstrap,jquery&theme=dark" />
 
-### Backend & Database
+### Backend and Databases
 <img src="https://skillicons.dev/icons?i=nodejs,php,py,django,java,spring,mysql&theme=dark" />
 
-### DevOps & Cloud
+### DevOps and Cloud
 <img src="https://skillicons.dev/icons?i=docker,nginx,heroku,netlify,cloudflare,azure,github&theme=dark" />
 
 ### Development Tools
 <img src="https://skillicons.dev/icons?i=vscode,visualstudio,idea,postman,linux,raspberrypi,arduino&theme=dark" />
 
-### Design & Creativity
+### Design and Creativity
 <img src="https://skillicons.dev/icons?i=ps,ai,figma&theme=dark" />
 
 </div>
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub Analytics 📊
 
 <div align="center">
   <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=gabryca&show_icons=true&include_all_commits=true&theme=radical&count_private=true" alt="AnonymousGCA's github stats" />
@@ -80,7 +80,7 @@ const anonymousGCA = {
 
 ---
 
-## 🏆 GitHub Trophies
+## GitHub Trophies 🏆
 
 <div align="center">
   <img src="https://gh-trophy.cdnsoft.net/?username=gabryca&theme=radical&no-frame=true&margin-w=15&margin-h=15&column=7" alt="GitHub Trophies"/>
@@ -88,7 +88,7 @@ const anonymousGCA = {
 
 ---
 
-## 🌟 Featured Projects
+## Some Featured Projects 🌟
 
 <div align="center">
 
@@ -102,28 +102,27 @@ const anonymousGCA = {
 
 ---
 
-## 💼 Professional Services
+## A basic Side Hustle 💼
 
 <div align="center">
 
 ### 🎨 Custom Web Development
-I create **stunning, responsive websites** tailored to your business needs!
+I create custom websits from the ground up!
 
 [![Portfolio Example 1](https://img.shields.io/badge/🌐%20MZEYFILMS-Visit%20Live%20Site-FF6B6B?style=for-the-badge)](https://mzeyfilms.com)
 [![Portfolio Example 2](https://img.shields.io/badge/🍝%20Restaurant%20Demo-View%20Project-4ECDC4?style=for-the-badge)](https://ristoranteaquazzurrasveltekit.netlify.app/)
 
-### 💡 What I Offer:
-- **Modern Web Applications** with cutting-edge technologies
-- **Mobile-First Responsive Design**
-- **Custom Backend Development**
-- **Performance Optimization**
-- **SEO-Friendly Architecture**
+### More Tech Details💡:
+- **Modern Web Applications** compatible with several hosting services
+- **Responsive Design**
+- **Customized backend as needed**
+- **SEO, AEO and GEO**
 
 </div>
 
 ---
 
-## 📈 Contribution Graph
+## Contributions Graph 📈
 
 <div align="center">
   <img src="contribution.svg" alt="Contribution Graph"/>
@@ -131,7 +130,7 @@ I create **stunning, responsive websites** tailored to your business needs!
 
 ---
 
-## 🎯 Current Focus
+## Current Focuses 🎯
 
 <div align="center">
 
@@ -156,17 +155,17 @@ mindmap
 
 ---
 
-## 💖 Support My Journey
+## Support Me 💖
 
 <div align="center">
 
-Your support fuels my passion for creating amazing digital experiences! ☕
+Your support makes everything better! ☕
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-%23FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/anonymousgca)
 [![PayPal](https://img.shields.io/badge/PayPal-Donate-%2300457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/AnonymousGCA)
 [![PayPal](https://img.shields.io/badge/Stripe-Donate-%2300457C?style=for-the-badge&logo=stripe&logoColor=white)](https://donate.stripe.com/3cscPteRbcOh716bII)
 
-### 🤝 Let's Connect & Collaborate!
+### Let's Connect! 🤝
 
 [![Discord](https://img.shields.io/badge/Discord-Chat%20with%20me-%235865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/RSp2CSuMny)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-%23EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anonymousgca@anonymousgca.eu)
@@ -177,7 +176,7 @@ Your support fuels my passion for creating amazing digital experiences! ☕
 
 <div align="center">
 
-### 💫 "Code is like humor. When you have to explain it, it's bad." - Cory House
+### "Code is like humor. When you have to explain it, it's bad." - Cory House 💫
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer&text=Thanks%20for%20visiting!&fontSize=16&fontColor=ffffff" width="100%">
 
