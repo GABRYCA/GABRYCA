@@ -71,7 +71,7 @@ const anonymousGCA = {
   <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=gabryca&show_icons=true&include_all_commits=true&theme=radical&count_private=true" alt="AnonymousGCA's github stats" />
   <br>
   <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=gabryca&theme=radical&layout=compact"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=gabryca&theme=radical&layout=compact"/>
 </div>
 
 <div align="center">
@@ -83,7 +83,7 @@ const anonymousGCA = {
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=gabryca&theme=radical&no-frame=true&margin-w=15&margin-h=15&column=7" alt="GitHub Trophies"/>
+  <img src="https://gh-trophy.cdnsoft.net/?username=gabryca&theme=radical&no-frame=true&margin-w=15&margin-h=15&column=7" alt="GitHub Trophies"/>
 </div>
 
 ---
@@ -93,10 +93,10 @@ const anonymousGCA = {
 <div align="center">
 
 ### 🎭 Artigianato Online Website
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=gabryca&repo=ArtigianatoOnline&theme=radical&bg_color=0D1117&title_color=5CECF7&text_color=ffffff)](https://github.com/GABRYCA/ArtigianatoOnline)
+[![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=gabryca&repo=ArtigianatoOnline&theme=radical&bg_color=0D1117&title_color=5CECF7&text_color=ffffff)](https://github.com/GABRYCA/ArtigianatoOnline)
 
 ### 📚 School Algorithms Collection
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=gabryca&repo=Algoritmi_scuola&theme=radical&bg_color=0D1117&title_color=5CECF7&text_color=ffffff)](https://github.com/GABRYCA/Algoritmi_scuola)
+[![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=gabryca&repo=Algoritmi_scuola&theme=radical&bg_color=0D1117&title_color=5CECF7&text_color=ffffff)](https://github.com/GABRYCA/Algoritmi_scuola)
 
 </div>
 
