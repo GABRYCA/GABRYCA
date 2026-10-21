@@ -80,14 +80,6 @@ const anonymousGCA = {
 
 ---
 
-## GitHub Trophies 🏆
-
-<div align="center">
-  <img src="https://gh-trophy.cdnsoft.net/?username=gabryca&theme=radical&no-frame=true&margin-w=15&margin-h=15&column=7" alt="GitHub Trophies"/>
-</div>
-
----
-
 ## Some Featured Projects 🌟
 
 <div align="center">
@@ -97,26 +89,6 @@ const anonymousGCA = {
 
 ### 📚 School Algorithms Collection
 [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=gabryca&repo=Algoritmi_scuola&theme=radical&bg_color=0D1117&title_color=5CECF7&text_color=ffffff)](https://github.com/GABRYCA/Algoritmi_scuola)
-
-</div>
-
----
-
-## A basic Side Hustle 💼
-
-<div align="center">
-
-### 🎨 Custom Web Development
-I create custom websits from the ground up!
-
-[![Portfolio Example 1](https://img.shields.io/badge/🌐%20MZEYFILMS-Visit%20Live%20Site-FF6B6B?style=for-the-badge)](https://mzeyfilms.com)
-[![Portfolio Example 2](https://img.shields.io/badge/🍝%20Restaurant%20Demo-View%20Project-4ECDC4?style=for-the-badge)](https://ristoranteaquazzurrasveltekit.netlify.app/)
-
-### More Tech Details💡:
-- **Modern Web Applications** compatible with several hosting services
-- **Responsive Design**
-- **Customized backend as needed**
-- **SEO, AEO and GEO**
 
 </div>
 
