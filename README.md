@@ -49,9 +49,9 @@ I build production web applications, cross-platform mobile apps, and developer t
 
 ## Highlights
 
-* 🎓 **BSc in Computer Science**, Università degli Studi dell'Insubria (with open-source LaTeX & web guides)
+* 🎓 **BSc in Computer Science**, Università degli Studi dell'Insubria (with open-source LaTeX and web guides)
 * 🤖 **RoboCup Junior**, National robotics competitor (Cobianchi Team KiloHertz)
-* ⚡ **Hackathons & OSS**, SVST Hackathon participant · GitHub Arctic Code Vault Contributor
+* ⚡ **Hackathons**, SVST Hackathon participant
 
 ---
 
