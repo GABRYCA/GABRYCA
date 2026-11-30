@@ -1,157 +1,64 @@
-# 👋 Hello there, I'm AnonymousGCA!
+# Hi, I'm GABRYCA 👋
 
-<div align="center">
+**Web and Mobile, Full-Stack Software Developer** · BSc Computer Science (University of Insubria) · EU (Italy / Remote)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=5CECF7&center=true&vCenter=true&random=true&width=435&lines=GCA's_+Full-Stack_Developer;GCA's_+Svelte%2BSvelteKit+enthusiast;GCA's_+Hackathon+Staff;GCA's_+Passionate+Developer)](https://git.io/typing-svg)
+I build production web applications, cross-platform mobile apps, and developer tooling, from responsive SvelteKit with PocketBase websites to Kotlin Multiplatform apps, Flutter, and Dockerized backends.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=header&text=&fontSize=16" width="100%">
-
-### I'm a good old Passionate Developer 🌟
-
-[![Discord](https://img.shields.io/badge/Discord-Join%20My%20Server-%235865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/RSp2CSuMny)
-[![Website](https://img.shields.io/badge/Website-Visit%20Now-%2300D4AA?style=for-the-badge&logo=safari&logoColor=white)](https://anonymousgca.eu/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Check%20Out-%23FF6B6B?style=for-the-badge&logo=firefox&logoColor=white)](https://anonymousgca.eu/)
-
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-anonymousgca.eu-111827?style=for-the-badge)](https://anonymousgca.eu)
+[![Projects](https://img.shields.io/badge/All_Projects-Showcase-2563EB?style=for-the-badge)](https://anonymousgca.eu/projects)
+[![Discord](https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/RSp2CSuMny)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-059669?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anonymousgca@anonymousgca.eu)
 
 ---
 
-## Something About Me
+## Showcase
 
-```javascript
-const anonymousGCA = {
-    code: ["JavaScript", "Java", "Python", "C++", "PHP", "Dart"],
-    askMeAbout: ["web dev", "frontend", "backend", "svelte"],
-    technologies: {
-        frontend: {
-            js: ["SvelteKit", "jQuery", "Bootstrap"],
-            css: ["CSS3", "Bootstrap"]
-        },
-        backend: {
-            js: ["Node.js", "Express"],
-            python: ["Django"],
-            java: ["Spring", "Maven", "Gradle", "JavaFX"],
-            php: ["Pure PHP"]
-        },
-        databases: ["MySQL", "MariaDB", "PostgreSQL"],
-        devOps: ["Docker", "Nginx", "Netlify", "Vercel", "Coolify", "Cloudflare"],
-        tools: ["VSCode", "IntelliJ", "Postman"]
-    },
-    currentProject: "Building and studying at university in computer science 💼",
-    funFact: "I debug with .log and functions and it doesn't bother me! 🐛"
-};
-```
+### 🌐 Web Development
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **MZEYFILMS** | Live portfolio and media showcase for an award-winning filmmaker, backed by a headless CMS | SvelteKit, PocketBase, Bootstrap | [Website](https://mzeyfilms.com) · [Github](https://github.com/GABRYCA/com.mzeyfilms.svelte) |
+| **Ristorante Aquazzurra Resort** | Production multilingual restaurant website (IT / EN / DE) designed and shipped end-to-end | SvelteKit, Paraglide i18n | [Website](https://ristoranteaquazzurrasveltekit.netlify.app/) · [Github](https://github.com/GABRYCA/RistoranteAquazzurraSvelteKit) |
+| **ArtigianatoOnline** | Full-stack Italian artisan marketplace (university's exam assessment) with reverse-proxy SSL, Docker setup and CI/CD | Node.js, Express, PostgreSQL, Docker, Nginx | [GitHub](https://github.com/GABRYCA/ArtigianatoOnline) |
+| **svelte-tooltip-gca** | Zero-dependency, theme-aware tooltip action for Svelte 5 using native Popover API | TypeScript, Svelte 5, CSS | [GitHub](https://github.com/GABRYCA/svelte-tooltip-gca) · [npm](https://www.npmjs.com/package/svelte-tooltip-gca) · [Demo](https://gabryca.github.io/svelte-tooltip-gca/) |
+| **Portfolio (`eu.anonymousgca.svelte`)** | Personal showcase and utility hub deployed on Cloudflare Pages | SvelteKit, Svelte 5, Bun, Cloudflare | [Website](https://anonymousgca.eu) · [Github](https://github.com/GABRYCA/eu.anonymousgca.svelte) |
 
-<div align="center">
+### 📱 Mobile Development
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **MelanomaTNM** | Cross-platform Android and iOS medical staging app (university's exam assessment) with real-time cloud sync | Kotlin, Kotlin Multiplatform, Compose, Firebase Firestore | [GitHub](https://github.com/GABRYCA/MelanomaTNM) |
+| **Mobile Development Notes** | Open-source Kotlin/Android course handbook and interactive web notes | Kotlin, Android, LaTeX, GitHub Pages | [Website](https://gabryca.github.io/appunti-programmazione-dispositivi-mobili/) · [Github](https://github.com/GABRYCA/appunti-programmazione-dispositivi-mobili) |
 
-## Some Tech I like
-
-### Frontend
-<img src="https://skillicons.dev/icons?i=html,css,js,svelte,bootstrap,jquery&theme=dark" />
-
-### Backend and Databases
-<img src="https://skillicons.dev/icons?i=nodejs,php,py,django,java,spring,mysql&theme=dark" />
-
-### DevOps and Cloud
-<img src="https://skillicons.dev/icons?i=docker,nginx,heroku,netlify,cloudflare,azure,github&theme=dark" />
-
-### Development Tools
-<img src="https://skillicons.dev/icons?i=vscode,visualstudio,idea,postman,linux,raspberrypi,arduino&theme=dark" />
-
-### Design and Creativity
-<img src="https://skillicons.dev/icons?i=ps,ai,figma&theme=dark" />
-
-</div>
+### 🛠️ Developer Tooling and Systems
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **baan-c-vscode** | VSCode extension for Baan C and Infor LN (3GL/4GL): syntax, formatting, diagnostics and 1,100+ completions | TypeScript, VSCode API, esbuild | [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=AnonymousGCA.baan-c-vscode) · [Github](https://github.com/GABRYCA/baan-c-vscode) |
+| **PrisonTeam / Prison** | Core contributor to a long-running open-source server plugin | Java, Spigot/Paper API, Gradle | [GitHub](https://github.com/PrisonTeam/Prison) |
+| **BookRecommender** | Client-server book recommendation platform with concurrent socket handling (university's exam assessment) | Java, JavaFX, Multithreaded Sockets, PostgreSQL | [Github](https://github.com/GABRYCA/BookRecommender) |
+| **ml-stress-rest** | Wearable sensor ML classification study (EDA, SVM, Logistic Regression, Random Forest) (university's exam assessment) | MATLAB, Machine Learning | [GitHub](https://github.com/GABRYCA/ml-stress-rest) |
 
 ---
 
-## GitHub Analytics 📊
+## Tech Stack
 
-<div align="center">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=gabryca&show_icons=true&include_all_commits=true&theme=radical&count_private=true" alt="AnonymousGCA's github stats" />
-  <br>
-  <br>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=gabryca&theme=radical&layout=compact"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gabryca&theme=radical&hide_border=true&stroke=0000&background=0D1117&ring=5CECF7&fire=5CECF7&currStreakLabel=5CECF7" alt="GitHub Streak Stats"/>
-</div>
+* **Web Frontend:** TypeScript, JavaScript, SvelteKit / Svelte 5, HTML5 / CSS3, Tailwind / Bootstrap, Paraglide i18n
+* **Mobile:** Kotlin Multiplatform (KMP), Compose Multiplatform, Android (Kotlin), Dart
+* **Backend and Data:** Node.js, Express, PocketBase, PostgreSQL, Firebase Firestore, Java (Spring / JavaFX), REST APIs
+* **Infra and Tooling:** Docker, Nginx, Cloudflare Pages, GitHub Actions, Coolify, Bun, esbuild, Git
 
 ---
 
-## Some Featured Projects 🌟
+## Highlights
 
-<div align="center">
-
-### 🎭 Artigianato Online Website
-[![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=gabryca&repo=ArtigianatoOnline&theme=radical&bg_color=0D1117&title_color=5CECF7&text_color=ffffff)](https://github.com/GABRYCA/ArtigianatoOnline)
-
-### 📚 School Algorithms Collection
-[![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=gabryca&repo=Algoritmi_scuola&theme=radical&bg_color=0D1117&title_color=5CECF7&text_color=ffffff)](https://github.com/GABRYCA/Algoritmi_scuola)
-
-</div>
+* 🎓 **BSc in Computer Science** — Università degli Studi dell'Insubria (with open-source LaTeX & web guides)
+* 🤖 **RoboCup Junior** — National robotics competitor (Cobianchi Team KiloHertz)
+* ⚡ **Hackathons & OSS** — SVST Hackathon participant · GitHub Arctic Code Vault Contributor
 
 ---
 
-## Contributions Graph 📈
+## Work With Me
 
-<div align="center">
-  <img src="contribution.svg" alt="Contribution Graph"/>
-</div>
+I'm currently **open to Web / Mobile Developer roles** (EU) and may consider **freelance web and app builds**.
 
----
-
-## Current Focuses 🎯
-
-<div align="center">
-
-```mermaid
-mindmap
-  root((AnonymousGCA))
-    Learning
-      Advanced SvelteKit
-      Computer Science
-      Cloud Architecture
-    Building
-      Client Projects
-      Open Source Tools
-      Personal Portfolio
-    Goals
-      Master DevOps
-      Contribute More
-      Mentor Others
-```
-
-</div>
-
----
-
-## Support Me 💖
-
-<div align="center">
-
-Your support makes everything better! ☕
-
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-%23FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/anonymousgca)
-[![PayPal](https://img.shields.io/badge/PayPal-Donate-%2300457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/AnonymousGCA)
-[![PayPal](https://img.shields.io/badge/Stripe-Donate-%2300457C?style=for-the-badge&logo=stripe&logoColor=white)](https://donate.stripe.com/3cscPteRbcOh716bII)
-
-### Let's Connect! 🤝
-
-[![Discord](https://img.shields.io/badge/Discord-Chat%20with%20me-%235865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/RSp2CSuMny)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-%23EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anonymousgca@anonymousgca.eu)
-
-</div>
-
----
-
-<div align="center">
-
-### "Code is like humor. When you have to explain it, it's bad." - Cory House 💫
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer&text=Thanks%20for%20visiting!&fontSize=16&fontColor=ffffff" width="100%">
-
-<img src="https://komarev.com/ghpvc/?username=gabryca&label=Profile%20Views&color=5CECF7&style=flat-square" alt="Profile Views"/>
-
-</div>
+* 🌐 **Portfolio:** [anonymousgca.eu](https://anonymousgca.eu)
+* 📩 **Email:** [gabrycaretti@gmail.com](mailto:gabrycaretti@gmail.com)
+* 💬 **Discord:** [Join Server](https://discord.gg/RSp2CSuMny)
