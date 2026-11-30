@@ -7,7 +7,7 @@ I build production web applications, cross-platform mobile apps, and developer t
 [![Portfolio](https://img.shields.io/badge/Portfolio-anonymousgca.eu-111827?style=for-the-badge)](https://anonymousgca.eu)
 [![Projects](https://img.shields.io/badge/All_Projects-Showcase-2563EB?style=for-the-badge)](https://anonymousgca.eu/projects)
 [![Discord](https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/RSp2CSuMny)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-059669?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anonymousgca@anonymousgca.eu)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-059669?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrycaretti@gmail.com)
 
 ---
 
