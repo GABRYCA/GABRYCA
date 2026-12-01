@@ -20,6 +20,7 @@ I build production web applications, cross-platform mobile apps, and developer t
 | **Ristorante Aquazzurra Resort** | Production multilingual restaurant website (IT / EN / DE) designed and shipped end-to-end | SvelteKit, Paraglide i18n | [Website](https://ristoranteaquazzurrasveltekit.netlify.app/) · [Github](https://github.com/GABRYCA/RistoranteAquazzurraSvelteKit) |
 | **ArtigianatoOnline** | Full-stack Italian artisan marketplace with reverse-proxy SSL, Docker setup and CI/CD | Node.js, Express, PostgreSQL, Docker, Nginx | [GitHub](https://github.com/GABRYCA/ArtigianatoOnline) |
 | **svelte-tooltip-gca** | Zero-dependency, theme-aware tooltip action for Svelte 5 using native Popover API | TypeScript, Svelte 5, CSS | [GitHub](https://github.com/GABRYCA/svelte-tooltip-gca) · [npm](https://www.npmjs.com/package/svelte-tooltip-gca) · [Demo](https://gabryca.github.io/svelte-tooltip-gca/) |
+| **svelte-elevenlabs** | Svelte 5 library and SvelteKit 3 showcase for ElevenLabs Conversational AI | TypeScript, Svelte 5, CSS | [Github](https://github.com/GABRYCA/svelte-elevenlabs) · [Demo](https://svelte-elevenlabs.anonymousgca.eu/) |
 | **Portfolio** | Personal showcase and utility hub deployed on Cloudflare Pages | SvelteKit, Svelte 5, Bun, Cloudflare | [Website](https://anonymousgca.eu) · [Github](https://github.com/GABRYCA/eu.anonymousgca.svelte) |
 
 ### 📱 Mobile Development
