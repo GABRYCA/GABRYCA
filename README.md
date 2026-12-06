@@ -17,7 +17,7 @@ I build web applications, cross-platform mobile apps, and developer tooling, fro
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **MZEYFILMS** | Live portfolio and media showcase for a filmmaker, backed by a headless CMS | SvelteKit, PocketBase, Bootstrap | [Website](https://mzeyfilms.com) · [Github](https://github.com/GABRYCA/com.mzeyfilms.svelte) |
-| **Ristorante Aquazzurra Resort** | Multilingual restaurant website (IT / EN / DE) | SvelteKit, Paraglide i18n | [Website](https://ristoranteaquazzurrasveltekit.netlify.app/) · [Github](https://github.com/GABRYCA/RistoranteAquazzurraSvelteKit) |
+| **Ristorante Aquazzurra Resort** | Multilingual restaurant website | SvelteKit, Paraglide i18n | [Website](https://ristoranteaquazzurrasveltekit.netlify.app/) · [Github](https://github.com/GABRYCA/RistoranteAquazzurraSvelteKit) |
 | **ArtigianatoOnline** | Full-stack Italian artisan marketplace with reverse-proxy SSL, Docker setup and CI/CD | Node.js, Express, PostgreSQL, Docker, Nginx | [GitHub](https://github.com/GABRYCA/ArtigianatoOnline) |
 | **svelte-tooltip-gca** | Tooltip action component for Svelte 5 using native Popover API | TypeScript, Svelte 5, CSS | [GitHub](https://github.com/GABRYCA/svelte-tooltip-gca) · [npm](https://www.npmjs.com/package/svelte-tooltip-gca) · [Demo](https://gabryca.github.io/svelte-tooltip-gca/) |
 | **svelte-elevenlabs** | Svelte 5 library and SvelteKit 3 showcase for ElevenLabs Conversational AI | TypeScript, Svelte 5, CSS | [Github](https://github.com/GABRYCA/svelte-elevenlabs) · [Demo](https://svelte-elevenlabs.anonymousgca.eu/) |
@@ -32,9 +32,9 @@ I build web applications, cross-platform mobile apps, and developer tooling, fro
 ### 🛠️ Developer Tooling and Systems
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **baan-c-vscode** | VSCode extension for Baan C and Infor LN (3GL/4GL): syntax, formatting, diagnostics and a lot, really a lot of completions | TypeScript, VSCode API, esbuild | [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=AnonymousGCA.baan-c-vscode) · [Github](https://github.com/GABRYCA/baan-c-vscode) |
-| **PrisonTeam / Prison** | Core contributor to a long-running open-source server plugin for a really popular game | Java, Spigot/Paper API, Gradle | [GitHub](https://github.com/PrisonTeam/Prison) |
-| **BookRecommender** | Client with server book recommendation platform with concurrent socket handling | Java, JavaFX, Multithreaded Sockets, PostgreSQL | [Github](https://github.com/GABRYCA/BookRecommender) |
+| **baan-c-vscode** | VSCode extension for Baan C and Infor LN (3GL/4GL). Syntax, formatting, diagnostics and a lot, a lot of completions | TypeScript, VSCode API, esbuild | [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=AnonymousGCA.baan-c-vscode) · [Github](https://github.com/GABRYCA/baan-c-vscode) |
+| **PrisonTeam / Prison** | Core contributor to an open-source server plugin for a really popular game | Java, Spigot/Paper API, Gradle | [GitHub](https://github.com/PrisonTeam/Prison) |
+| **BookRecommender** | Client-Server book recommendation platform with concurrent socket handling | Java, JavaFX, Multithreaded Sockets, PostgreSQL | [Github](https://github.com/GABRYCA/BookRecommender) |
 | **ml-stress-rest** | Wearable sensor ML classification study (EDA, SVM, Logistic Regression, Random Forest) | MATLAB, Machine Learning | [GitHub](https://github.com/GABRYCA/ml-stress-rest) |
 
 ---
