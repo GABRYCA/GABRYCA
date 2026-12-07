@@ -16,23 +16,23 @@ I build web applications, cross-platform mobile apps, and developer tooling, fro
 ### 🌐 Web Development
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **MZEYFILMS** | Live portfolio and media showcase for a filmmaker, backed by a headless CMS | SvelteKit, PocketBase, Bootstrap | [Website](https://mzeyfilms.com) · [Github](https://github.com/GABRYCA/com.mzeyfilms.svelte) |
-| **Ristorante Aquazzurra Resort** | Multilingual restaurant website | SvelteKit, Paraglide i18n | [Website](https://ristoranteaquazzurrasveltekit.netlify.app/) · [Github](https://github.com/GABRYCA/RistoranteAquazzurraSvelteKit) |
+| **MZEYFILMS** | Live portfolio and media showcase for a filmmaker, backed by a headless CMS | SvelteKit, PocketBase, Bootstrap | [Website](https://mzeyfilms.com) [Github](https://github.com/GABRYCA/com.mzeyfilms.svelte) |
+| **Ristorante Aquazzurra Resort** | Multilingual restaurant website | SvelteKit, Paraglide i18n | [Website](https://ristoranteaquazzurrasveltekit.netlify.app/) [Github](https://github.com/GABRYCA/RistoranteAquazzurraSvelteKit) |
 | **ArtigianatoOnline** | Full-stack Italian artisan marketplace with reverse-proxy SSL, Docker setup and CI/CD | Node.js, Express, PostgreSQL, Docker, Nginx | [GitHub](https://github.com/GABRYCA/ArtigianatoOnline) |
-| **svelte-tooltip-gca** | Tooltip action component for Svelte 5 using native Popover API | TypeScript, Svelte 5, CSS | [GitHub](https://github.com/GABRYCA/svelte-tooltip-gca) · [npm](https://www.npmjs.com/package/svelte-tooltip-gca) · [Demo](https://gabryca.github.io/svelte-tooltip-gca/) |
-| **svelte-elevenlabs** | Svelte 5 library and SvelteKit 3 showcase for ElevenLabs Conversational AI | TypeScript, Svelte 5, CSS | [Github](https://github.com/GABRYCA/svelte-elevenlabs) · [Demo](https://svelte-elevenlabs.anonymousgca.eu/) |
-| **Portfolio** | Personal portfolio deployed on Cloudflare Pages | SvelteKit, Svelte 5, Bun, Cloudflare | [Website](https://anonymousgca.eu) · [Github](https://github.com/GABRYCA/eu.anonymousgca.svelte) |
+| **svelte-tooltip-gca** | Tooltip action component for Svelte 5 using native Popover API | TypeScript, Svelte 5, CSS | [GitHub](https://github.com/GABRYCA/svelte-tooltip-gca) [npm](https://www.npmjs.com/package/svelte-tooltip-gca) [Demo](https://gabryca.github.io/svelte-tooltip-gca/) |
+| **svelte-elevenlabs** | Svelte 5 library and SvelteKit 3 showcase for ElevenLabs Conversational AI | TypeScript, Svelte 5, CSS | [Github](https://github.com/GABRYCA/svelte-elevenlabs) [Demo](https://svelte-elevenlabs.anonymousgca.eu/) |
+| **Portfolio** | Personal portfolio deployed on Cloudflare Pages | SvelteKit, Svelte 5, Bun, Cloudflare | [Website](https://anonymousgca.eu) [Github](https://github.com/GABRYCA/eu.anonymousgca.svelte) |
 
 ### 📱 Mobile Development
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **MelanomaTNM** | Cross-platform Android and iOS medical staging app featuring Firebase Firestore | Kotlin, Kotlin Multiplatform, Compose, Firebase Firestore | [GitHub](https://github.com/GABRYCA/MelanomaTNM) |
-| **Mobile Development Notes** | Open-source Kotlin/Android course handbook and interactive web notes | Kotlin, Android, LaTeX, GitHub Pages | [Website](https://gabryca.github.io/appunti-programmazione-dispositivi-mobili/) · [Github](https://github.com/GABRYCA/appunti-programmazione-dispositivi-mobili) |
+| **Mobile Development Notes** | Open-source Kotlin/Android course handbook and interactive web notes | Kotlin, Android, LaTeX, GitHub Pages | [Website](https://gabryca.github.io/appunti-programmazione-dispositivi-mobili/) [Github](https://github.com/GABRYCA/appunti-programmazione-dispositivi-mobili) |
 
 ### 🛠️ Developer Tooling and Systems
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **baan-c-vscode** | VSCode extension for Baan C and Infor LN (3GL/4GL). Syntax, formatting, diagnostics and a lot, a lot of completions | TypeScript, VSCode API, esbuild | [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=AnonymousGCA.baan-c-vscode) · [Github](https://github.com/GABRYCA/baan-c-vscode) |
+| **baan-c-vscode** | VSCode extension for Baan C and Infor LN (3GL/4GL). Syntax, formatting, diagnostics and a lot, a lot of completions | TypeScript, VSCode API, esbuild | [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=AnonymousGCA.baan-c-vscode) [Github](https://github.com/GABRYCA/baan-c-vscode) |
 | **PrisonTeam / Prison** | Core contributor to an open-source server plugin for a really popular game | Java, Spigot/Paper API, Gradle | [GitHub](https://github.com/PrisonTeam/Prison) |
 | **BookRecommender** | Client-Server book recommendation platform with concurrent socket handling | Java, JavaFX, Multithreaded Sockets, PostgreSQL | [Github](https://github.com/GABRYCA/BookRecommender) |
 | **ml-stress-rest** | Wearable sensor ML classification study (EDA, SVM, Logistic Regression, Random Forest) | MATLAB, Machine Learning | [GitHub](https://github.com/GABRYCA/ml-stress-rest) |
@@ -59,6 +59,8 @@ I build web applications, cross-platform mobile apps, and developer tooling, fro
 ## Work With Me
 
 I'm currently **open to Web and Mobile Developer roles** (EU) and may consider **freelance web and app builds**.
+
+# 🦖 I CAN AND WILL LEARN ANY STACK AS AND IF NECESSARY
 
 * 🌐 **Portfolio:** [anonymousgca.eu](https://anonymousgca.eu)
 * 📩 **Email:** [gabrycaretti@gmail.com](mailto:gabrycaretti@gmail.com)
