@@ -1,6 +1,6 @@
 # Hi, I'm GABRYCA 👋
 
-**Web and Mobile, Full-Stack Software Developer** · BSc Computer Science (University of Insubria) · EU (Italy / Remote)
+**Web and Mobile, Full-Stack Software Developer**, BSc Computer Science (University of Insubria), EU (Italy / Remote)
 
 I build web applications, cross-platform mobile apps, and developer tooling, including but not limited to Flutter, and Dockerized backends.
 
