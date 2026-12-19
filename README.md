@@ -2,7 +2,7 @@
 
 **Web and Mobile, Full-Stack Software Developer** · BSc Computer Science (University of Insubria) · EU (Italy / Remote)
 
-I build web applications, cross-platform mobile apps, and developer tooling, from responsive SvelteKit with PocketBase websites to Kotlin Multiplatform apps, Flutter, and Dockerized backends.
+I build web applications, cross-platform mobile apps, and developer tooling, including but not limited to Flutter, and Dockerized backends.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-anonymousgca.eu-111827?style=for-the-badge)](https://anonymousgca.eu)
 [![Projects](https://img.shields.io/badge/All_Projects-Showcase-2563EB?style=for-the-badge)](https://anonymousgca.eu/projects)
