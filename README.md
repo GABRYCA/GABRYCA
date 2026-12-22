@@ -64,4 +64,5 @@ I'm currently **open to Web and Mobile Developer roles** (EU) and may consider *
 
 * 🌐 **Portfolio:** [anonymousgca.eu](https://anonymousgca.eu)
 * 📩 **Email:** [gabrycaretti@gmail.com](mailto:gabrycaretti@gmail.com)
+* 👤 **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/gabriele-caretti/)
 * 💬 **Discord:** [Join Server](https://discord.gg/RSp2CSuMny)
